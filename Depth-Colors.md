@@ -2,7 +2,7 @@
 ### Add fog underneath water surface to make water appear non-fully translucent or murky
 ** **
 
-### Modes:
+**Modes**:
 
 ## Regular (Recommended) | Equally fill water volume with selected depth color
 - **Clarity** | Adjust how clear water is regardless of **Murkiness**
