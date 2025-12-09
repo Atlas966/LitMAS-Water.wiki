@@ -2,7 +2,7 @@
 **Water Color**
 - Master color control, overrides individual color control, such as foam color or post process color
 
-Depth Masked Refraction
+### Depth Masked Refraction
 - Mask out ring around objects in front of water surface
 
 **Distortion Modes**
