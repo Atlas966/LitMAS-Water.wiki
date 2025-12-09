@@ -1,9 +1,12 @@
 # Depth Color
+### Add fog underneath water surface to make water appear non-fully translucent or murky
+** **
+
 ## Modes:
 
 ## Regular (Recommended) | Equally fill water volume with selected depth color
 - **Clarity** | Adjust how clear water is regardless of **Murkiness**
-- **Murkiness** | Adjust how murky the water is, factored in with clarity and overall depth color
+- **Murkiness** | Adjust how murky the water is, factored in with **Clarity** and overall depth color
 ** **
 
 ## Distance Based | Fill water volume between Shallow and Deep colors based on distance
