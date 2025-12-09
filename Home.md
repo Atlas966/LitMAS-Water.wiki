@@ -3,12 +3,14 @@ Understand the controls and features of LitMAS Water 3 by reading the documentat
 # LitMAS Water 3 Shader
 ## Water Attributes 
 Control basic water colors, distortion, and appearance
-- Basic Water Appearance
-  - Color and Specular Handling
-- Distortion Modes
-  - None
-  - Normal
-  - Chromatic Aberration
+- [Basic Water Appearance](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#controlling-basic-water-appearance-and-color)
+  - [Color](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#water-color)
+  - [Specular Handling](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
+- [Distortion Modes](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#distortion-modes)
+  - [None](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
+  - [Normal](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
+  - [Chromatic Aberration](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
+- [Depth Masked Refraction](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#depth-masked-refraction)
 - Depth Colors
   - Regular
   - Distance Based
