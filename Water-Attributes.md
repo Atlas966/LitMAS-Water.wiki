@@ -24,4 +24,4 @@
 
 ## BRDF Lut
 - **Toggle** | Customize how light is reflected off the water surface. This effect can make your water look strange if not used in proper scenario
-- BRDF Ramp | Ramp used for BRDF lighting
+- **BRDF Ramp** | Ramp used for BRDF lighting
