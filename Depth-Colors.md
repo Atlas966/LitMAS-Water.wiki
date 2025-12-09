@@ -1,5 +1,5 @@
 # Depth Color
-### Add fog underneath water surface to make water appear non-fully translucent or murky
+## Add fog underneath water surface to make water appear non-fully translucent or murky
 ** **
 
 ## Modes:
