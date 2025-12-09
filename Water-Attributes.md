@@ -2,6 +2,10 @@
 ### Water Color
 - Master color control, overrides individual color control, such as foam color or post process color
 
+## Specular
+- Smoothness should stay at ~0.95 - 1, water is not a dull looking surface
+- Reflectivity | How bright SSR and cubemaps appear on water surface. Keep relatively low, at ~0.25 - 0.5
+
 ### Depth Masked Refraction
 - Mask out ring around objects in front of water surface
 
