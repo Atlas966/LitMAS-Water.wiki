@@ -1,5 +1,5 @@
 ## Controlling basic water appearance and color
-**Water Color**
+### Water Color
 - Master color control, overrides individual color control, such as foam color or post process color
 
 ### Depth Masked Refraction
