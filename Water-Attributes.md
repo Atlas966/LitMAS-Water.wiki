@@ -1,5 +1,5 @@
 # Water Attributes
-### Control the main color, specular, distortion, and more of the water
+### Control important aspect of water visuals, such as main water color, distortion modes, and more
 ** **
 
 ## Settings:
