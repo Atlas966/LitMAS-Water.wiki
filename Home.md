@@ -1,6 +1,7 @@
 Understand the controls and features of LitMAS Water 3 by reading the documentation below.
 
 # LitMAS Water 3 Shader
+** **
 ## Water Attributes 
 Control basic water colors, distortion, and appearance
 - [Basic Water Appearance](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#controlling-basic-water-appearance-and-color)
@@ -14,16 +15,17 @@ Control basic water colors, distortion, and appearance
 - [Depth Colors](https://github.com/Atlas966/LitMAS-Water/wiki/Depth-Colors#depth-color)
   - [Regular](https://github.com/Atlas966/LitMAS-Water/wiki/Depth-Colors#regular-recommended--equally-fill-water-volume-with-selected-depth-color)
   - [Distance Based](https://github.com/Atlas966/LitMAS-Water/wiki/Depth-Colors#distance-based--fill-water-volume-between-shallow-and-deep-colors-based-on-distance)
-- Anti-Tile
+** **
 
 ## Normals
-Control over water normals, with advanced normal processing options for advanced visuals
+Control over water normals, with advanced normal processing options for unique visuals
 - [Normals](https://github.com/Atlas966/LitMAS-Water/wiki/Normals#normals)
 - [Micro Normals](https://github.com/Atlas966/LitMAS-Water/wiki/Normals#micro-normals)
-- Rain Drop Ripples
+- [Rain Drop Ripples](https://github.com/Atlas966/LitMAS-Water/wiki/Normals#rain-drop-ripples)
 - [Dynamic Ripples](https://github.com/Atlas966/LitMAS-Water/wiki/Dynamic-Ripples#dynamic-ripples)
   - [How it works](https://github.com/Atlas966/LitMAS-Water/wiki/Dynamic-Ripples#how-does-it-work)
   - [Getting Started](https://github.com/Atlas966/LitMAS-Water/wiki/Dynamic-Ripples#getting-started)
+** **
 
 ## Waves
 - Gerstner Waves
@@ -34,6 +36,7 @@ Control over water normals, with advanced normal processing options for advanced
 - Noise Waves
 - Dynamic Ripples Waves
   - High Poly Water Plane
+** **
 
 ## Foam
 - Gerstner Wave Foam
@@ -41,6 +44,7 @@ Control over water normals, with advanced normal processing options for advanced
 - Extra Options
   - Parallax
   - Foam UV Distortion
+** **
 
 ## UV Options
 ### Flowmapping
@@ -51,6 +55,7 @@ Control over water normals, with advanced normal processing options for advanced
 ### Distorted UV's
 - Distortion Texture
 - Distortion Controls
+** **
 
 ## Other
 - Post Processing
@@ -62,3 +67,4 @@ Control over water normals, with advanced normal processing options for advanced
   - Alpha Mask Painter Tool
     - Instructions
     - How it works
+** **
