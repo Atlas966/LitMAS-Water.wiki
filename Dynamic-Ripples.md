@@ -2,7 +2,7 @@
 ## Add **dynamic ripples** for objects that enter water volume, in addition to pre-placed ripples
 ** **
 
-## How does it work?:
+## How does it work?
 **Dynamic Ripples** work via a setup with a ripples particles using a custom shader applied to a ripple particle, which is viewed by a camera only rendering ripple particles. Precise setup of the Dynamic Ripple system that does not adhere to proper setup will result in a broken mess, so read carefully.
 ** ** 
 
