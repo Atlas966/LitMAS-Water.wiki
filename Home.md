@@ -11,19 +11,19 @@ Control basic water colors, distortion, and appearance
   - [Normal](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
   - [Chromatic Aberration](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
 - [Depth Masked Refraction](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#depth-masked-refraction)
-- Depth Colors
-  - Regular
-  - Distance Based
+- [Depth Colors](https://github.com/Atlas966/LitMAS-Water/wiki/Depth-Colors#depth-color)
+  - [Regular](https://github.com/Atlas966/LitMAS-Water/wiki/Depth-Colors#regular-recommended--equally-fill-water-volume-with-selected-depth-color)
+  - [Distance Based](https://github.com/Atlas966/LitMAS-Water/wiki/Depth-Colors#distance-based--fill-water-volume-between-shallow-and-deep-colors-based-on-distance)
 - Anti-Tile
 
 ## Normals
 Control over water normals, with advanced normal processing options for advanced visuals
-- Normals
-- Micro Normals
+- [Normals](https://github.com/Atlas966/LitMAS-Water/wiki/Normals#normals)
+- [Micro Normals](https://github.com/Atlas966/LitMAS-Water/wiki/Normals#micro-normals)
 - Rain Drop Ripples
-- Dynamic Ripples
-  - How it works
-  - Debug View
+- [Dynamic Ripples](https://github.com/Atlas966/LitMAS-Water/wiki/Dynamic-Ripples#dynamic-ripples)
+  - [How it works](https://github.com/Atlas966/LitMAS-Water/wiki/Dynamic-Ripples#how-does-it-work)
+  - [Getting Started](https://github.com/Atlas966/LitMAS-Water/wiki/Dynamic-Ripples#getting-started)
 
 ## Waves
 - Gerstner Waves
