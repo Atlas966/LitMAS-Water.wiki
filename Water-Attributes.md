@@ -16,14 +16,14 @@
 ## Soft Intersection
 - **Enable Soft Intersection Toggle** | Enables soft intersection between water surface and objects penetrating the water surface, high recommended to enable this
 - **Soft Intersection Intensity** | Changes how soft the fade is between water surface and penetrating geometry, keep around `~0.2 - 0.4`
-<img width="1000" height="650" alt="SoftIntersection" src="https://github.com/user-attachments/assets/562f6636-64c0-4c34-a08a-af5976a83c53" />
+<img width="1025" height="650" alt="SoftIntersection" src="https://github.com/user-attachments/assets/562f6636-64c0-4c34-a08a-af5976a83c53" />
 
 - **⚠️Warning regarding waves⚠️** | Keeping this setting enabled when any type of wave is enabled will result in an offset from where the soft intersection is displayed on the water surface, and where it actually is. So, if waves are enabled, it is highly recommended to disable soft intersection.
 ** **
 
 ## Depth Masked Refraction
 - **Toggle** | Mask out ring around objects in front of water surface
-<img width="1000" height="650" alt="DMR" src="https://github.com/user-attachments/assets/3ad77bec-83fd-4810-b7c7-b69b9b5ebde7" />
+<img width="1025" height="650" alt="DMR" src="https://github.com/user-attachments/assets/3ad77bec-83fd-4810-b7c7-b69b9b5ebde7" />
 
 ** **
 
@@ -31,7 +31,7 @@
 - **None** | Used for Quest, if you plan to make water for Quest, set **Distortion Mode** to **None**
 - **Regular** | Use this for most cases
 - **Chromatic Aberration** | More costly than regular, but provides realistic Chromatic Aberration for water surface
-<img width="1000" height="650" alt="ChromaticAberration" src="https://github.com/user-attachments/assets/069e47e4-a740-411a-a6bc-a4e98e4d9471" />
+<img width="1025" height="650" alt="ChromaticAberration" src="https://github.com/user-attachments/assets/069e47e4-a740-411a-a6bc-a4e98e4d9471" />
 
 ** **
 
