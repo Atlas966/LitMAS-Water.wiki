@@ -14,15 +14,25 @@
 - **Tiling** | Keep high, `~50, 50`
 - **Micro Normal Close Fade Distance** | Keep at `0` unless you have a different setup
 - **Micro Normal Far Fade Distance** | Keep around `4-5` unless you have a different setup
+<img width="1000" height="650" alt="MicroNormal" src="https://github.com/user-attachments/assets/6ee9e234-5aff-4cb5-9ef2-5474b5af611e" />
+
+
 ** **
 
 ## Dynamic Ripples:
 - Refer to **[Dynamic Ripples](https://github.com/Atlas966/LitMAS-Water/wiki/Dynamic-Ripples#dynamic-ripples)** page to get started
+<img width="1000" height="650" alt="Dynamic Ripples" src="https://github.com/user-attachments/assets/6111d78d-f7ec-421f-83ac-fb01168fe01a" />
+
+
 ** **
 
 ## Rain Drop Ripples
 - **Enable Rain Drop Ripples Toggle** | Enables Rain Drop Ripples
-- **Tiling** - Smaller for smaller pools, larger for larger pools. Rain drop ripples with small tiling will not be visible at a distance, so consider the size of your pool
-- **Rain Drop Ripple Intensity** | Changes intensity of rain drop ripple normals
+- **Rain Drop Ripple Tiling** | Smaller for smaller pools, larger for larger pools. Rain drop ripples with small tiling will not be visible at a distance, so consider the size of your pool
+- **Rain Drop Ripple Intensity** | Changes intensity of rain drop ripple normals, depends on how hard you want it to be raining, `2 - 5`
+- **Rain Drop Ripple Speed** | Since the rain drop ripples are a flipbook texture, higher speeds look better. `25 - 35`
 - **Distorted UV Influence** | How much Distorted UV's influence the rain drop ripples, keep relatively low, `~0.1 - 0.25`
+<img width="1000" height="650" alt="RainDropRipples" src="https://github.com/user-attachments/assets/003d3362-0343-4cec-8e39-bfd0ca0ac0f0" />
+
+
 ** **
