@@ -28,14 +28,11 @@ Control over water normals, with advanced normal processing options for unique v
 ** **
 
 ## Waves
-- Gerstner Waves
-  - Controls
-- 3D Texture Waves
-- Gerstner and 3D Texture Waves
-  - Mixing Intensity
-- Noise Waves
-- Dynamic Ripples Waves
-  - High Poly Water Plane
+- [Gerstner Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#gerstner--waves-that-resemble-the-larger-waves-of-an-ocean)
+- [3D Texture Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#3d-texture--derive-waves-from-a-3d-texture)
+- [Gerstner and 3D Texture Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#gerstner--3d-texture)
+- [Noise Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#noise)
+- [Dynamic Ripples Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#dynamic-ripple-waves)
 ** **
 
 ## Foam
