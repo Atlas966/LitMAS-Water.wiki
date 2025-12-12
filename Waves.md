@@ -31,6 +31,7 @@ Waves derived from procedural noise texture
 - **Noise Waves Scale** | Value depends on water volume size, starting at `10`
 - **Noise Waves Height** | Value (once again) depends on water volume size and preference, starting around `2 - 8` works well
 - **Noise Waves Direction** | Direction noise waves flow in, manual adjustment is required to suit your preference
+** **
 
 ### Dynamic Ripple Waves
 Waves derived from the Dynamic Ripples render texture
