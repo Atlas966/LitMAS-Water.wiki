@@ -32,7 +32,7 @@ Waves derived from procedural noise texture
 - **Noise Waves Height** | Value (once again) depends on water volume size and preference, starting around `2 - 8` works well
 - **Noise Waves Direction** | Direction noise waves flow in, manual adjustment is required to suit your preference
 
-## Dynamic Ripple Waves
+### Dynamic Ripple Waves
 Waves derived from the Dynamic Ripples render texture
 - **Dynamic Ripple Wave Height** | Height of dynamic ripple waves, since they are just ripples, this should remain low, `~0.275 - 0.4`
 - Water plane notice | Dynamic Ripple Waves need a high-poly water plane to properly show up without being pointy, click `Assign High Poly Water Plane` to automatically assign a high-poly plane to your water volume
