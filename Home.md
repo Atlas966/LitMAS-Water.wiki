@@ -7,6 +7,7 @@ Control basic water colors, distortion, and appearance
 - [Basic Water Appearance](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#controlling-basic-water-appearance-and-color)
   - [Color](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#water-color)
   - [Specular Handling](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
+- [Soft Intersection](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#soft-intersection)
 - [Distortion Modes](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#distortion-modes)
   - [None](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
   - [Normal](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
