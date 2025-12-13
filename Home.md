@@ -79,7 +79,7 @@ Understand the controls and features of LitMAS Water 3 by reading the documentat
 - [Shader Settings](https://github.com/Atlas966/LitMAS-Water/wiki/Caustics#shader-settings)
 - [Visuals](https://github.com/Atlas966/LitMAS-Water/wiki/Caustics#visuals)
 - [Distorted UV's](https://github.com/Atlas966/LitMAS-Water/wiki/Caustics#uv-options)
-- Limitation
+- [Limitation](https://github.com/Atlas966/LitMAS-Water/wiki/Caustics#limitation)
 
 ## Other
 <img width="1000" height="600" alt="Other" src="https://github.com/user-attachments/assets/9b2f9474-5388-478d-a607-0362938f298e" />
