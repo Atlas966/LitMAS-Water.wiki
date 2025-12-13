@@ -48,6 +48,11 @@
 - **Offset** | Controls distortion texture scrolling across caustics, first value controls. first input is X axis scroll, second input is Y axis scroll. Keep values very low, around `~0.01 - 0.01`
 - **Distortion Strength** | How intense UV distortion is
 <img width="1000" height="600" alt="CausticsDistorted" src="https://github.com/user-attachments/assets/0e8efdf3-0e9e-48e5-9110-7690f0320699" />
+** **
+
+## Limitation
+Caustics projection stretches when on entirely vertical walls. This is a limitation that I have not been able to overcome. The working solution is to make the `Caustics Box` small enough so that it does not touch vertical walls. If you cannot make it small to not touch walls, then lower it so it only projects onto the floor. If the stretching is a non-issue to you, than go with it.
+<img width="1000" height="600" alt="CausticsIssue" src="https://github.com/user-attachments/assets/30b7dc13-e8c7-425c-8801-4d7fbd5d8986" />
 
 
 ** **
