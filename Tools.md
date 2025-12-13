@@ -39,3 +39,12 @@ To begin, click "Open Alpha Mask Painter Tool" in the Flowmap UV's section on yo
 
 <img width="1000" height="250" alt="ToolAlphaMaskPainterStart" src="https://github.com/user-attachments/assets/90229d04-1090-4879-b742-2ef40fd51223" />
 
+Hover your mouse over the water surface, the yellow ring gizmo is where you are painting away the water. Hold left mouse button, and drag to remove water. 
+
+## Alpha Masking Controls
+- **Brush Size** | Adjust brush size for more granular control of water alpha mask
+- **Opacity** | Opacity of alpha mask, change to make water more or less transparent in certain areas
+- **Brush types** | 4 brushes, each with increasing falloff. Choose which brush has the falloff you are looking for
+- **Reset Button** | Reset painted alpha mask
+- **Save To Texture** | Saves painted alpha mask to a texture and automatically assigns it to `Alpha Mask Slot`
+** **
