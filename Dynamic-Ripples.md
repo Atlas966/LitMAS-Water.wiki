@@ -6,10 +6,16 @@
 
 ## How does it work?
 **Dynamic Ripples** work via a setup with a ripples particles using a custom shader applied to a ripple particle, which is viewed by a camera only rendering ripple particles. Precise setup of the Dynamic Ripple system that does not adhere to proper setup will result in a broken mess, so read carefully.
+
+<img width="1000" height="600" alt="RippleCam" src="https://github.com/user-attachments/assets/c7dc1d56-bef9-4fd3-96da-500a7c49bdc9" />
+
 ** ** 
 
 ## Getting Started
 **Dynamic Ripples** begin with enabling the "**Dynamic Ripples Logic (DO NOT MODIFY)**" object underneath example **LitMAS Water Volumes** included in the package. 
+
+<img width="1000" height="220" alt="DRSObject" src="https://github.com/user-attachments/assets/1d2172bb-e3e4-471f-a0da-eaa46f40ec83" />
+
 
 After enabling, make sure to assign a unique **render texture** (There is already one assigned, however if you plan on having multiple volume with dynamic ripples, then you will need separate render textures for each of them) with a resolution of at least **1024x1024**. After this process is complete, that is all you need to do.
 ** **
