@@ -2,8 +2,7 @@
 ## Control important aspect of water visuals, such as main water color, distortion modes, and more
 ** **
 
-## Settings:
-** **
+## Settings
 ## Color
 - **Water Color** | Master color control, overrides individual color control, such as foam color or post process color
 ** **
