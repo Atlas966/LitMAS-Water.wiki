@@ -35,6 +35,10 @@ Derive waves from a 3D texture
 ### Gerstner + 3D Texture
 Gerstner and 3D Texture waves combined
 - Settings for both previously explained above
+
+<img width="1000" height="600" alt="Gerstner+3DTexture" src="https://github.com/user-attachments/assets/f200e4d3-e196-401c-9c0c-fa3962a2ab80" />
+
+
 ** ** 
 
 ### Noise
