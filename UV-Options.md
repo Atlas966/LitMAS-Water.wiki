@@ -29,7 +29,7 @@
 
 ## Distort the UV's of water surface for interesting visuals
 
-## Distorted UV Settings
+## Distorted UV Controls
 - **Distortion** | Texture that will distort water surface, this texture can be anything, however something that resembles a noise pattern works best. Use included Wavey Distortion texture at `LitMAS Water/Assets/Textures/Other/Wavey Distortion.png` for simulated waves across water surface
 - **Enable Anti-Tile UV Distortion** | Applies anti tiling to `Distortion` texture
 - **Distort Overlay Intensity** | How much of an influence the distorted UV's have on water UV's, keep relatively low, around `~0.1 - 0.25`
