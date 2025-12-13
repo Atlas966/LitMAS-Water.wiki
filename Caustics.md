@@ -8,6 +8,7 @@
 
 ## How does it work?:
 **Caustics** in LitMAS Water 3 work independently of a water volume, they are their own object called the **Caustics Box**. The **Caustics Box** comes with every example LitMAS Water Volume, with their own scene gizmo. Selecting the **Caustics Box** lets you see where it is covering. Caustics do NOT work on Meta Quest, a premade `Platform Event` script is already setup to auto-disable it on Meta Quest.
+
 <img width="1000" height="600" alt="Causticsbox" src="https://github.com/user-attachments/assets/4cb16c24-f07a-4681-9460-e946125c4595" />
 
 
