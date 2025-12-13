@@ -1,4 +1,8 @@
 # Water Attributes
+
+<img width="1000" height="600" alt="WaterAttributes" src="https://github.com/user-attachments/assets/d785d9df-a470-45f2-b761-e136c7a570b5" />
+
+
 ## Control important aspect of water visuals, such as main water color, distortion modes, and more
 ** **
 
