@@ -63,11 +63,12 @@ Understand the controls and features of LitMAS Water 3 by reading the documentat
 
 ## Other
 - Post Processing
-  - Grayscale
-  - Saturation
-  - Contrast
-  - Midtone Cotnrol
-- Alpha Masking
+  - [Grayscale](https://github.com/Atlas966/LitMAS-Water/wiki/Other#grayscale)
+  - [Saturation](https://github.com/Atlas966/LitMAS-Water/wiki/Other#saturation)
+  - [Contrast](https://github.com/Atlas966/LitMAS-Water/wiki/Other#contrast)
+  - [Posterize](https://github.com/Atlas966/LitMAS-Water/wiki/Other#posterize)
+  - [Midtones](https://github.com/Atlas966/LitMAS-Water/wiki/Other#midtones)
+- [Alpha Masking](https://github.com/Atlas966/LitMAS-Water/wiki/Other#alpha-masking)
 ** **
 ## Tools
 <img width="1000" height="600" alt="Tools" src="https://github.com/user-attachments/assets/be6902b6-7a05-4669-b1bd-a62c7615782c" />
