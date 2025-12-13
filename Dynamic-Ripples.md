@@ -1,4 +1,6 @@
 # Dynamic Ripples
+<img width="1000" height="660" alt="Dynamic Ripples" src="https://github.com/user-attachments/assets/017ac51f-0deb-46fb-91a9-e5be477e287d" />
+
 ## Add **dynamic ripples** for objects that enter water volume, in addition to pre-placed ripples
 ** **
 
