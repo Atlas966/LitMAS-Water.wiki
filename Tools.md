@@ -27,3 +27,15 @@ Hover your mouse over the water surface, the yellow ring gizmo is where you are 
 - **Brush types** | 4 brushes, each with increasing falloff. Choose which brush has the falloff you are looking for
 - **Reset Button** | Reset painted flowmap 
 - **Save To Texture** | Saves painted flowmap to a texture and automatically marks it as a normal map. This also fixes the flow direction
+** **
+
+## Alpha Mask Painter
+<img width="1000" height="600" alt="ToolAlphaMaskPainter" src="https://github.com/user-attachments/assets/2f1fca40-6e30-4e26-8089-c2d6febac216" />
+
+## Paint holes in water surface to effectively mask it out
+
+## Alpha Mask Painter Guide
+To begin, click "Open Alpha Mask Painter Tool" in the Flowmap UV's section on your material, or, open it manually. Located in `AtlasUtils/LitMAS Water/Flowmap Painter`. Then, select your LitMAS Water Volume. Change `Preview Mode` to "Direct Preview" if you want to see the raw flowmap being painted. Otherwise leave it on "LitMAS Water". `Flowmap Texture Size` should be left at 512. Click `Start Painting`.
+
+<img width="1000" height="250" alt="ToolAlphaMaskPainterStart" src="https://github.com/user-attachments/assets/90229d04-1090-4879-b742-2ef40fd51223" />
+
