@@ -47,5 +47,14 @@ Refer to [Rain Drop Ripples page](https://github.com/Atlas966/LitMAS-Water/wiki/
   - **Green** | Adjust Green midtone
 <img width="1000" height="600" alt="PPMidtone" src="https://github.com/user-attachments/assets/79768775-1f3d-496d-b34f-5c63e02e8510" />
 
+** **
 
+## Alpha Masking
+<img width="1000" height="600" alt="AlphaMasking" src="https://github.com/user-attachments/assets/0ab8aede-15fa-49e2-815c-edd989cfea78" />
+
+## Mask out water with an alpha mask
+## Alpha Masking Settings
+- **Open Alpha Masking Tool Button** | Opens Alpha Masking Painter, refer to [Alpha Mask Painter guide](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#alpha-mask-painter) to learn how to paint alpha masks to mask out water surface
+- **Alpha Mask** | Assign alpha mask here. Alpha mask can be any texture with an alpha channel
+- **Alpha Falloff** | Edge falloff of `Alpha Mask`, adjust this to control how hard the edges of your alpha mask are
 ** **
