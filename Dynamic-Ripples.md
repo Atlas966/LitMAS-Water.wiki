@@ -54,7 +54,7 @@ While largely the same as **pre-placed ripple customization**, dynamic ripple cu
 
 If you want different ripples for different pools, then you will need to clone the `Ripple.prefab`, customize it, and locate the `Ripple Trigger` object under `Ripples Triggers` on your water volume. From there, scroll down the UltEvents list, and find the `gameobject.Instantiate` event, and drag in your custom ripple prefab.
 
-<img width="973" height="260" alt="RippleTriggerLocatio" src="https://github.com/user-attachments/assets/b8da883b-f28f-4a91-9e03-cd907d85c051" />
+<img width="973" height="300" alt="RippleTriggerLocatio" src="https://github.com/user-attachments/assets/b8da883b-f28f-4a91-9e03-cd907d85c051" />
 
 
 <img width="1004" height="750" alt="DynamicRippleReplaceLocation" src="https://github.com/user-attachments/assets/83661b71-2018-4969-b7a2-e704364c0c5b" />
