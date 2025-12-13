@@ -61,6 +61,15 @@ Understand the controls and features of LitMAS Water 3 by reading the documentat
   - [Distortion Controls](https://github.com/Atlas966/LitMAS-Water/wiki/UV-Options#distorted-uv-controls)
 ** **
 
+## Tools
+<img width="1000" height="600" alt="Tools" src="https://github.com/user-attachments/assets/be6902b6-7a05-4669-b1bd-a62c7615782c" />
+
+## Included tools in LitMAS Water 3
+- [Flowmap Painter](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#flowmap-painter)
+  - [Guide](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#flowmap-painter-guide)
+- [Alpha Mask Painter](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#alpha-mask-painter)
+  - [Guide](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#alpha-mask-painter-guide)
+** **
 ## Other
 <img width="1000" height="600" alt="Other" src="https://github.com/user-attachments/assets/9b2f9474-5388-478d-a607-0362938f298e" />
 
@@ -72,11 +81,3 @@ Understand the controls and features of LitMAS Water 3 by reading the documentat
   - [Midtones](https://github.com/Atlas966/LitMAS-Water/wiki/Other#midtones)
 - [Alpha Masking](https://github.com/Atlas966/LitMAS-Water/wiki/Other#alpha-masking)
 ** **
-## Tools
-<img width="1000" height="600" alt="Tools" src="https://github.com/user-attachments/assets/be6902b6-7a05-4669-b1bd-a62c7615782c" />
-
-## Included tools in LitMAS Water 3
-- [Flowmap Painter](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#flowmap-painter)
-  - [Guide](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#flowmap-painter-guide)
-- [Alpha Mask Painter](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#alpha-mask-painter)
-  - [Guide](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#alpha-mask-painter-guide)
