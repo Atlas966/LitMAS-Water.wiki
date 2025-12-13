@@ -1,4 +1,8 @@
 # Waves
+
+<img width="1000" height="600" alt="Waves" src="https://github.com/user-attachments/assets/01af0d33-f131-47ec-80a1-21b043760633" />
+
+
 ## Control the appearance of 3D waves on the water surface
 ** **
 
@@ -10,6 +14,10 @@ Waves that resemble the larger waves of an ocean
 - **Wavelength** | Size of individual waves, value largely depends on water volume size, starting around `3.5` is recommended
 - **Amplitude** | Linear size of each wave, keep relatively low at `~0.05 - 0.1`
 - **Speed** | Value depends on preference, starting around `1 - 3` works well
+
+<img width="1000" height="600" alt="WavesGerstenr" src="https://github.com/user-attachments/assets/2ad7c810-f79f-419d-8e0f-388ca01a7b36" />
+
+
 ** **
 
 ### 3D Texture
