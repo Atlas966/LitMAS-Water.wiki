@@ -41,6 +41,10 @@ Adjust the `Rate over time` value under `Emission` on the ripple emitter to adju
 To have custom-shaped ripples, make your own ripple ring, which should have a smooth falloff on all edges, inside and out. The ripple ring included in the package has a falloff of around `15px`, this is necessary to create a smooth falloff between the ripple edge and the water. 
 
 Then, simply clone the existing ripple material on the ripple particles and assign your new ripple ring, or, create a new material, assign the `Ripple` shader, located in `AtlasShaders/LitMAS Water/Ripple`
+
+<img width="1024" height="1024" alt="Ripple" src="https://github.com/user-attachments/assets/b5cca79c-e8f0-49cc-8ed6-7f08d06062c7" />
+
+
 ** ** 
 
 ## Dynamic Ripple Customization
