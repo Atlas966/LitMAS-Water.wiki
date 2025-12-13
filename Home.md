@@ -35,6 +35,7 @@ Control over water normals, with advanced normal processing options for unique v
 ## Waves
 <img width="1000" height="600" alt="Waves" src="https://github.com/user-attachments/assets/01af0d33-f131-47ec-80a1-21b043760633" />
 
+Control the appearance of 3D waves on the water surface
 - [Gerstner Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#gerstner--waves-that-resemble-the-larger-waves-of-an-ocean)
 - [3D Texture Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#3d-texture--derive-waves-from-a-3d-texture)
 - [Gerstner and 3D Texture Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#gerstner--3d-texture)
