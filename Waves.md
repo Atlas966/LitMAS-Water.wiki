@@ -53,3 +53,7 @@ Waves derived from procedural noise texture
 Waves derived from the Dynamic Ripples render texture
 - **Dynamic Ripple Wave Height** | Height of dynamic ripple waves, since they are just ripples, this should remain low, `~0.275 - 0.4`
 - Water plane notice | Dynamic Ripple Waves need a high-poly water plane to properly show up without being pointy, click `Assign High Poly Water Plane` to automatically assign a high-poly plane to your water volume
+
+<img width="1000" height="600" alt="WavesDynamicRipples" src="https://github.com/user-attachments/assets/ea1b9c4d-3265-47b3-93ee-3d4eea41d9a8" />
+
+** **
