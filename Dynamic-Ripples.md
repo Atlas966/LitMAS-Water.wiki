@@ -64,4 +64,8 @@ If you want different ripples for different pools, then you will need to clone t
 
 ## Debug View
 Enable debug view to view the dynamic ripple render texture directly on the water surface. If you are making a ripple camera from scratch, this can help with alignment.
+
+<img width="1000" height="600" alt="DynamicRippleDebug" src="https://github.com/user-attachments/assets/4d6270d2-57ea-4597-b5c0-ff3bc5a63b79" />
+
+
 ** **
