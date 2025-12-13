@@ -44,6 +44,9 @@ Control the appearance of 3D waves on the water surface
 ** **
 
 ## Foam
+<img width="1000" height="600" alt="Foam" src="https://github.com/user-attachments/assets/e434257f-0d43-4783-bdbf-6b1744039c1e" />
+
+Control foam across the water surface
 - Gerstner Wave Foam
   - Controls
 - Extra Options
