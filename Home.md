@@ -3,6 +3,8 @@ Understand the controls and features of LitMAS Water 3 by reading the documentat
 # LitMAS Water 3 Shader
 ** **
 ## Water Attributes 
+<img width="1000" height="600" alt="WaterAttributes" src="https://github.com/user-attachments/assets/d785d9df-a470-45f2-b761-e136c7a570b5" />
+
 Control basic water colors, distortion, and appearance
 - [Basic Water Appearance](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#controlling-basic-water-appearance-and-color)
   - [Color](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#water-color)
@@ -19,6 +21,8 @@ Control basic water colors, distortion, and appearance
 ** **
 
 ## Normals
+<img width="1000" height="600" alt="Normals" src="https://github.com/user-attachments/assets/8b650b4c-c3b8-4b9c-9ec3-0db4a00839d0" />
+
 Control over water normals, with advanced normal processing options for unique visuals
 - [Normals](https://github.com/Atlas966/LitMAS-Water/wiki/Normals#normals)
 - [Micro Normals](https://github.com/Atlas966/LitMAS-Water/wiki/Normals#micro-normals)
@@ -29,6 +33,8 @@ Control over water normals, with advanced normal processing options for unique v
 ** **
 
 ## Waves
+<img width="1000" height="600" alt="Waves" src="https://github.com/user-attachments/assets/01af0d33-f131-47ec-80a1-21b043760633" />
+
 - [Gerstner Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#gerstner--waves-that-resemble-the-larger-waves-of-an-ocean)
 - [3D Texture Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#3d-texture--derive-waves-from-a-3d-texture)
 - [Gerstner and 3D Texture Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#gerstner--3d-texture)
