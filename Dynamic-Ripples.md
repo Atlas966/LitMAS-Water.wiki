@@ -50,7 +50,13 @@ Then, simply clone the existing ripple material on the ripple particles and assi
 ## Dynamic Ripple Customization
 While largely the same as **pre-placed ripple customization**, dynamic ripple customization requires an extra step. The dynamic ripple particle that is hooked onto objects that enter the water is found in `LitMAS Water/Systems/Ripples/Ripple.prefab`. This ripple prefab is what is used for dynamic ripple particles. Customize it the same as pre-placed ripples, and save.
 
+
+
 If you want different ripples for different pools, then you will need to clone the `Ripple.prefab`, customize it, and locate the `Ripple Trigger` object under `Ripples Triggers` on your water volume. From there, scroll down the UltEvents list, and find the `gameobject.Instantiate` event, and drag in your custom ripple prefab.
+
+<img width="1004" height="800" alt="DynamicRippleReplaceLocation" src="https://github.com/user-attachments/assets/83661b71-2018-4969-b7a2-e704364c0c5b" />
+
+
 ** **
 
 ## Debug View
