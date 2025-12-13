@@ -70,6 +70,17 @@ Understand the controls and features of LitMAS Water 3 by reading the documentat
 - [Alpha Mask Painter](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#alpha-mask-painter)
   - [Guide](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#alpha-mask-painter-guide)
 ** **
+
+## Caustics
+<img width="1000" height="600" alt="Caustics" src="https://github.com/user-attachments/assets/7bce162f-fd8e-4ed4-8569-1a32dbfe1508" />
+
+## Caustics volumes for caustic projection underwater
+- [How does it work?](https://github.com/Atlas966/LitMAS-Water/wiki/Caustics#how-does-it-work)
+- [Shader Settings](https://github.com/Atlas966/LitMAS-Water/wiki/Caustics#shader-settings)
+- [Visuals](https://github.com/Atlas966/LitMAS-Water/wiki/Caustics#visuals)
+- [Distorted UV's](https://github.com/Atlas966/LitMAS-Water/wiki/Caustics#uv-options)
+- Limitation
+
 ## Other
 <img width="1000" height="600" alt="Other" src="https://github.com/user-attachments/assets/9b2f9474-5388-478d-a607-0362938f298e" />
 
