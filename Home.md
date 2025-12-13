@@ -60,9 +60,9 @@ Flowmapping
   - Instructions
   - How it works
 - Shader flowmap controls
-Distorted UV's
-- Distortion Texture
-- Distortion Controls
+- Distorted UV's
+  - Distortion Texture
+  - Distortion Controls
 ** **
 
 ## Other
