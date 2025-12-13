@@ -55,12 +55,12 @@ Control foam across the water surface
 ** **
 
 ## UV Options
-### Flowmapping
+Flowmapping
 - Flowmapping Tool
   - Instructions
   - How it works
 - Shader flowmap controls
-### Distorted UV's
+Distorted UV's
 - Distortion Texture
 - Distortion Controls
 ** **
