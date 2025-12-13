@@ -18,6 +18,7 @@ Refer to [Rain Drop Ripples page](https://github.com/Atlas966/LitMAS-Water/wiki/
 ## Enables post processing filters on for water color
 
 ## Post Processing Options
+- **Enable Post Processing** | Enables post processing
 ## Grayscale
 - **Grayscale Toggle** | Make water color grayscale, no color besides black and white 
 <img width="1000" height="600" alt="PPGrayscale" src="https://github.com/user-attachments/assets/47114af3-f113-43f8-a2e2-67d40a384ed5" />
