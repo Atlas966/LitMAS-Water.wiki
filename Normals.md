@@ -1,4 +1,8 @@
 # Normal Control
+
+<img width="1000" height="600" alt="Normals" src="https://github.com/user-attachments/assets/8b650b4c-c3b8-4b9c-9ec3-0db4a00839d0" />
+
+
 ## Control main normals of water surface
 ** **
 
