@@ -55,6 +55,9 @@ Control foam across the water surface
 ** **
 
 ## UV Options
+<img width="1000" height="600" alt="UV Options" src="https://github.com/user-attachments/assets/e7a5487d-e6b2-43ba-b89b-e1c4bb630342" />
+
+Control the flow of water with flowmapping, or distort UV's with UV distortion
 - Flowmapping
   - Flowmapping Tool
     - Instructions
