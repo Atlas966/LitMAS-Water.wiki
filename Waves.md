@@ -26,6 +26,10 @@ Derive waves from a 3D texture
 - **Displacement Tiling** | How many 3D texture waves there across water surface, value largely depends on preference and water volume size
 - **Wave Speed** | Value depends on preference, starting around `.5 - 1` works well
 - **Wave Height** | Height of 3D texture waves, higher the value the more pointy the waves become, keep relatively low, `~0.25 - 75`
+
+<img width="1000" height="600" alt="Waves3DTexture" src="https://github.com/user-attachments/assets/ff8d7753-3c2e-4f7a-9e31-64705141e3ec" />
+
+
 ** ** 
 
 ### Gerstner + 3D Texture
