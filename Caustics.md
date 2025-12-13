@@ -19,8 +19,8 @@
 - **Caustics** | Caustics texture, shader is additive, so use additive textures. There are 5 example caustic textures in `LitMAS Water/Systems/Caustics/Textures`
 - **Enable Anti-Tile** | Enables anti-tiling on caustics. Highly recommended to leave on
 - **Caustic Scale** | Scale of caustics
-- **Flow A (XY = Speed) | Speed of 1st scrolling caustic texture, first input is X axis scroll, second input is Y axis scroll
-- **Flow B (XY = Speed) | Speed of 2nd scrolling caustic texture, first input is X axis scroll, second input is Y axis scroll
+- **Flow A (XY = Speed)** | Speed of 1st scrolling caustic texture, first input is X axis scroll, second input is Y axis scroll
+- **Flow B (XY = Speed)** | Speed of 2nd scrolling caustic texture, first input is X axis scroll, second input is Y axis scroll
 ** **
 
 ## Visuals
