@@ -2,13 +2,13 @@
 ## Control main normals of water surface
 ** **
 
-## Normals:
+## Normals
 - **Enable Anti-Tile Toggle** | Help prevent normal map tiling by enabling this toggle. Works best on small water volumes
 - **Water Flow X** | How fast water flows on the X plane
 - **Water Flow Y** | How fast water flows on the Y plane
 ** **
 
-## Micro Normals:
+## Micro Normals
 - **Enable Micro Normals Toggle** | Enables Micro Normals
 - **Micro Normal Map** | Using the same normal as the regular normals will work well
 - **Tiling** | Keep high, `~50, 50`
@@ -19,7 +19,7 @@
 
 ** **
 
-## Dynamic Ripples:
+## Dynamic Ripples
 - Refer to **[Dynamic Ripples](https://github.com/Atlas966/LitMAS-Water/wiki/Dynamic-Ripples#dynamic-ripples)** page to get started
 <img width="1000" height="600" alt="Dynamic Ripples" src="https://github.com/user-attachments/assets/6111d78d-f7ec-421f-83ac-fb01168fe01a" />
 
