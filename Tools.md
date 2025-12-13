@@ -16,6 +16,7 @@ To begin, click "Open Flowmap Painter Tool" in the Flowmap UV's section on your 
 <img width="1000" height="290" alt="ToolFlowmapStartPainting" src="https://github.com/user-attachments/assets/8737df97-6e4f-4f07-9b5c-fbfa6883e223" />
 
 Hover your mouse over the water surface, the yellow ring gizmo is where you are painting the flow. Hold left mouse button, and drag in the direction you want the water to flow in. The real time preview direction does not reflect the final flow, after pressing `Save To Texture` button and saving the texture, the flow will be corrected to flow in the proper direction you were dragging your mouse in.
+
 <img width="1000" height="600" alt="ToolFlowmapUsage" src="https://github.com/user-attachments/assets/6d7ad30c-95fb-42f2-adb4-7168dd4879ba" />
 
 
