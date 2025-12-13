@@ -42,7 +42,7 @@ To have custom-shaped ripples, make your own ripple ring, which should have a sm
 
 Then, simply clone the existing ripple material on the ripple particles and assign your new ripple ring, or, create a new material, assign the `Ripple` shader, located in `AtlasShaders/LitMAS Water/Ripple`
 
-<img width="1024" height="1024" alt="Ripple" src="https://github.com/user-attachments/assets/b5cca79c-e8f0-49cc-8ed6-7f08d06062c7" />
+<img width="1000" height="900" alt="Ripple" src="https://github.com/user-attachments/assets/b5cca79c-e8f0-49cc-8ed6-7f08d06062c7" />
 
 
 ** ** 
