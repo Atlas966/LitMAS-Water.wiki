@@ -31,6 +31,7 @@
 ** **
 
 ## Rain Drop Ripples
+**Rain Drop Ripples** are located in the `Other` category at the bottom of the list
 - **Enable Rain Drop Ripples Toggle** | Enables Rain Drop Ripples
 - **Rain Drop Ripple Tiling** | Smaller for smaller pools, larger for larger pools. Rain drop ripples with small tiling will not be visible at a distance, so consider the size of your pool
 - **Rain Drop Ripple Intensity** | Changes intensity of rain drop ripple normals, depends on how hard you want it to be raining, `2 - 5`
