@@ -21,7 +21,7 @@
 <img width="1000" height="600" alt="UVFlowmapDebug" src="https://github.com/user-attachments/assets/9caad22e-82c8-4c03-a19a-06024d359603" />
 
 ## Flowmap Painter Tool
-- Refer to Flowmap Painter page to learn how to create flowmaps
+- Refer to [Flowmap Painter Guide](https://github.com/Atlas966/LitMAS-Water/wiki/Tools#flowmap-painter) to learn how to create flowmaps
 ** **
 
 ## Distorted UV's
