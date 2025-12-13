@@ -5,15 +5,12 @@ Understand the controls and features of LitMAS Water 3 by reading the documentat
 ## Water Attributes 
 <img width="1000" height="600" alt="WaterAttributes" src="https://github.com/user-attachments/assets/d785d9df-a470-45f2-b761-e136c7a570b5" />
 
-Control basic water colors, distortion, and appearance
+## Control basic water colors, distortion, and appearance
 - [Basic Water Appearance](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#controlling-basic-water-appearance-and-color)
   - [Color](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#water-color)
   - [Specular Handling](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
 - [Soft Intersection](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#soft-intersection)
 - [Distortion Modes](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#distortion-modes)
-  - [None](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
-  - [Normal](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
-  - [Chromatic Aberration](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#specular)
 - [Depth Masked Refraction](https://github.com/Atlas966/LitMAS-Water/wiki/Water-Attributes#depth-masked-refraction)
 - [Depth Colors](https://github.com/Atlas966/LitMAS-Water/wiki/Depth-Colors#depth-color)
   - [Regular](https://github.com/Atlas966/LitMAS-Water/wiki/Depth-Colors#regular-recommended--equally-fill-water-volume-with-selected-depth-color)
@@ -23,7 +20,7 @@ Control basic water colors, distortion, and appearance
 ## Normals
 <img width="1000" height="600" alt="Normals" src="https://github.com/user-attachments/assets/8b650b4c-c3b8-4b9c-9ec3-0db4a00839d0" />
 
-Control over water normals, with advanced normal processing options for unique visuals
+## Control over water normals, with advanced normal processing options for unique visuals
 - [Normals](https://github.com/Atlas966/LitMAS-Water/wiki/Normals#normals)
 - [Micro Normals](https://github.com/Atlas966/LitMAS-Water/wiki/Normals#micro-normals)
 - [Rain Drop Ripples](https://github.com/Atlas966/LitMAS-Water/wiki/Normals#rain-drop-ripples)
@@ -35,7 +32,7 @@ Control over water normals, with advanced normal processing options for unique v
 ## Waves
 <img width="1000" height="600" alt="Waves" src="https://github.com/user-attachments/assets/01af0d33-f131-47ec-80a1-21b043760633" />
 
-Control the appearance of 3D waves on the water surface
+## Control the appearance of 3D waves on the water surface
 - [Gerstner Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#gerstner--waves-that-resemble-the-larger-waves-of-an-ocean)
 - [3D Texture Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#3d-texture--derive-waves-from-a-3d-texture)
 - [Gerstner and 3D Texture Waves](https://github.com/Atlas966/LitMAS-Water/wiki/Waves#gerstner--3d-texture)
@@ -46,7 +43,7 @@ Control the appearance of 3D waves on the water surface
 ## Foam
 <img width="1000" height="600" alt="Foam" src="https://github.com/user-attachments/assets/e434257f-0d43-4783-bdbf-6b1744039c1e" />
 
-Control foam across the water surface
+## Control foam across the water surface
 - [Basic Foam Appearance](https://github.com/Atlas966/LitMAS-Water/wiki/Foam#foam)
   - [Settings](https://github.com/Atlas966/LitMAS-Water/wiki/Foam#settings)
 - Extra Options
@@ -57,15 +54,11 @@ Control foam across the water surface
 ## UV Options
 <img width="1000" height="600" alt="UV Options" src="https://github.com/user-attachments/assets/e7a5487d-e6b2-43ba-b89b-e1c4bb630342" />
 
-Control the flow of water with flowmapping, or distort UV's with UV distortion
-- Flowmapping
-  - Flowmapping Tool
-    - Instructions
-    - How it works
-  - Shader flowmap controls
-- Distorted UV's
-  - Distortion Texture
-  - Distortion Controls
+## Control the flow of water with flowmapping, or distort UV's with UV distortion
+- [Flowmapping](https://github.com/Atlas966/LitMAS-Water/wiki/UV-Options#flowmapping)
+- [Flowmap controls](https://github.com/Atlas966/LitMAS-Water/wiki/UV-Options#flowmap-uvs)
+- [Distorted UV's](https://github.com/Atlas966/LitMAS-Water/wiki/UV-Options#distorted-uvs)
+- [Distortion Controls](https://github.com/Atlas966/LitMAS-Water/wiki/UV-Options#distorted-uv-controls)
 ** **
 
 ## Other
