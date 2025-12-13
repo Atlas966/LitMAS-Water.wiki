@@ -14,7 +14,7 @@
 ## Getting Started
 **Dynamic Ripples** begin with enabling the "**Dynamic Ripples Logic (DO NOT MODIFY)**" object underneath example **LitMAS Water Volumes** included in the package. 
 
-<img width="1000" height="220" alt="DRSObject" src="https://github.com/user-attachments/assets/1d2172bb-e3e4-471f-a0da-eaa46f40ec83" />
+<img width="1000" height="200" alt="DRSObject" src="https://github.com/user-attachments/assets/1d2172bb-e3e4-471f-a0da-eaa46f40ec83" />
 
 
 After enabling, make sure to assign a unique **render texture** (There is already one assigned, however if you plan on having multiple volume with dynamic ripples, then you will need separate render textures for each of them) with a resolution of at least **1024x1024**. After this process is complete, that is all you need to do.
