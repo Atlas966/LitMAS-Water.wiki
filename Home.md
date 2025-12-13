@@ -62,6 +62,8 @@ Understand the controls and features of LitMAS Water 3 by reading the documentat
 ** **
 
 ## Other
+<img width="1000" height="600" alt="Other" src="https://github.com/user-attachments/assets/9b2f9474-5388-478d-a607-0362938f298e" />
+
 - Post Processing
   - [Grayscale](https://github.com/Atlas966/LitMAS-Water/wiki/Other#grayscale)
   - [Saturation](https://github.com/Atlas966/LitMAS-Water/wiki/Other#saturation)
