@@ -23,6 +23,9 @@ After enabling, make sure to assign a unique **render texture** (There is alread
 ## Pre-placed Ripples
 If you want water ripples around the area where a waterfall enters the water surface (for example), you can utilize **pre-placed ripples**. Additionally, if you do not want dynamic ripples for objects that enter the water (Saves performance) then you can also utilize this.
 
+<img width="1000" height="600" alt="PreplacedRipple" src="https://github.com/user-attachments/assets/b0d2cbe6-8876-4f3c-89da-5f70d429d471" />
+
+
 To use pre-placed ripples first **disable the `Ripple Triggers` (PLACEHOLDER) object, and keep the `Ripple Camera` enabled _ONLY_**. Then navigate to `LitMAS Water/Systems/Ripples`, where you will find `Ripple Emitter - Ring.prefab`, drag this onto your water surface, and you will notice it beings to emit ripples that show on the waters surface. This is a pre-placed ripple.
 ** ** 
 
