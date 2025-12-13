@@ -39,7 +39,7 @@ How much Distorted UV's change the foam UV's. Keep around `~8 - 10`. Distorted U
 
 ** **
 
-## Foam Distortion**
+## Foam Distortion
 - **Enable Foam Distortion** | Distorts foam for interesting visuals. Keep around `~0.05 - 0.2` Likely, foam will become invisible after enabled, to fix this, increase HDR intensity on `Foam Color`
   - **Foam Distortion** | How much foam gets distorted, adjust to preference, however `~0.035 - 0.075` is good 
 <img width="1000" height="600" alt="FoamDistortion" src="https://github.com/user-attachments/assets/f796b68d-d7f0-4e19-9ef6-c43cd03838d2" />
