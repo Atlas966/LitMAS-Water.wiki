@@ -36,6 +36,8 @@ How much Distorted UV's change the foam UV's. Keep around `~8 - 10`. Distorted U
 ## Foam Parallax
 - **Enable Foam Parallax Toggle** | Enables parallax on foam
   - **Foam Parallax Scale** | Depth of parallax effect on foam, parallax is intended to be extremely subtle, as such keep it around `~0.15 - 0.3`
+<img width="1000" height="600" alt="FoamParallax" src="https://github.com/user-attachments/assets/712eadbf-4a2c-4086-a0b6-268f27eb4e49" />
+
 
 ** **
 
