@@ -68,9 +68,6 @@ Understand the controls and features of LitMAS Water 3 by reading the documentat
   - Contrast
   - Midtone Cotnrol
 - Alpha Masking
-  - Alpha Mask Painter Tool
-    - Instructions
-    - How it works
 ** **
 ## Tools
 <img width="1000" height="600" alt="Tools" src="https://github.com/user-attachments/assets/be6902b6-7a05-4669-b1bd-a62c7615782c" />
