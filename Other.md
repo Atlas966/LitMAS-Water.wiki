@@ -40,7 +40,7 @@ Refer to [Rain Drop Ripples page](https://github.com/Atlas966/LitMAS-Water/wiki/
 <img width="1000" height="600" alt="PPPosterize" src="https://github.com/user-attachments/assets/63be88bd-f189-4d08-b614-4029f699fa06" />
 
 
-# Midtones
+## Midtones
 - **Midtones Toggle** | Experimental option, makes water color look interesting
   - **Red** | Adjust red midtone
   - **Blue** | Adjust Blue midtone
